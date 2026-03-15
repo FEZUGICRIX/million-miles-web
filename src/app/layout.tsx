@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { Inter } from 'next/font/google'
 import './globals.css'
 import { QueryProvider } from '@/shared/providers'
+import { Header } from '@/widgets/header'
 
 const inter = Inter({
 	variable: '--font-inter',
@@ -20,7 +21,12 @@ export default function RootLayout({
 	return (
 		<html lang='en'>
 			<body className={`${inter.variable} font-sans antialiased`}>
-				<QueryProvider>{children}</QueryProvider>
+				<QueryProvider>
+					<div className='min-h-screen bg-gray-50'>
+						<Header />
+						{children}
+					</div>
+				</QueryProvider>
 			</body>
 		</html>
 	)

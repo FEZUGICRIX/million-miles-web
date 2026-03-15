@@ -1,1 +1,1 @@
-export type { Car, CarFilters } from './types'
+export type { Car } from './types'
