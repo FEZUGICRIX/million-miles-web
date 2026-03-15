@@ -18,7 +18,10 @@
 /out/
 
 # Editor
+.vscode
 .kiro
+
+docs
 
 # production
 /build
